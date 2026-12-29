@@ -1,0 +1,11 @@
+CRL public OAuth verification website — draft files
+
+These are static GitHub Pages files, not an extension or an uploaded website.
+Copy index.html, privacy.html, terms.html, site.css and crl-logo.png into the folder that GitHub Pages serves in your existing repository. Do not overwrite your existing privacy policy or any project content without reviewing the differences. The current privacy and terms text is a draft; replace the "Draft for publication" line with the actual effective date when reviewed and adopted.
+The public URLs will depend on your existing repository / Pages configuration. If the repo is TheeFiery/creators-research-lab and Pages serves its root, the likely URLs are:
+https://theefiery.github.io/creators-research-lab/
+https://theefiery.github.io/creators-research-lab/privacy.html
+https://theefiery.github.io/creators-research-lab/terms.html
+Verify that these load when signed out before entering them in Google Cloud. Google's brand verification also requires ownership verification for the authorized domain in Google Search Console. If GitHub Pages project paths do not allow verification of the required property, use your own domain or a root user Pages site and verify it.
+Use crl-logo.png in the App logo upload. It is the existing 128x128 CRL extension icon.
+IMPORTANT: v0.6.1 clears local tokens and owner reports on disconnect, but it does not yet explicitly revoke the token at Google or periodically purge authorization-specific data on confirmed revocation. Do not submit claims that these features are implemented. Fix and test them before finalizing the privacy policy and OAuth verification; Google requires programmatic revocation and handling of related data. The homepage/terms/privacy drafts do not assert production verification has been achieved.
